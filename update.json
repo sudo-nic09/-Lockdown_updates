@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "apkUrl": "https://github.com/sudo-nic09/-Lockdown_updates/raw/main/LockdownShield-v1.0.0.apk",
+  "notes": "v1.0.0: auto media/file/link scanning (hash+header+IOC), share-to-scan, clipboard URL scan, privileged storage scan via Shizuku/Sui, auto-start protections.",
+  "publishedAt": "2026-12-25T17:23:35.306Z",
+  "mandatory": false,
+  "minSupportedVersion": "1.0.0"
+}
