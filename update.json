@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "apkUrl": "https://github.com/sudo-nic09/-Lockdown_updates/raw/main/LockdownShield-v1.0.0.apk",
+  "notes": "v1.0.0: Shizuku/Sui primary privileged backend (real binder APIs), auto defenses/containment, persistent toggles, auto update checks, fixed icons/mojibake.",
+  "publishedAt": "2026-12-15T09:11:48.360Z",
+  "mandatory": false,
+  "minSupportedVersion": "1.0.0"
+}
