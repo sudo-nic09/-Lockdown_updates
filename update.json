@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "apkUrl": "https://github.com/sudo-nic09/-Lockdown_updates/raw/main/LockdownShield-v1.0.1.apk",
-  "notes": "v1.0.1: Shizuku/Sui primary privileged backend (real binder APIs), automatic media/file/link scanning (hash+header+IOC), share-to-scan, clipboard URL scan, privileged storage scan, auto-start protections, UI/icon fixes.",
-  "publishedAt": "2026-12-25T17:33:41.981Z",
+  "version": "1.0.2",
+  "apkUrl": "https://github.com/sudo-nic09/-Lockdown_updates/raw/main/LockdownShield-v1.0.2.apk",
+  "notes": "v1.0.2: in-app download & install updates (no browser), shows app version in Settings, auto media/file/link scanning (hash+header/masquerade+IOC), share-to-scan, clipboard URL scan, privileged storage scan via Shizuku/Sui, auto-start protections.",
+  "publishedAt": "2026-12-25T18:28:10.500Z",
   "mandatory": false,
   "minSupportedVersion": "1.0.0"
 }
